@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1,AUROC,MCC
+4-mer + LogReg,0.898,0.847,0.783,0.813,0.945,0.744
+Length only (sanity check),0.716,0.0,0.0,0.0,0.526,0.0
+BLAST (train genes only),0.936,1.0,0.775,0.873,0.962,0.844
+DNABERT-2 fine-tuned,0.959,0.957,0.895,0.925,0.977,0.898
